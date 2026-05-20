@@ -1,0 +1,114 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    min-height:100vh;
+    padding:40px;
+    background:#2f3136;
+    color:white;
+}
+
+header{
+    padding:30px;
+    border-radius:20px;
+    margin-bottom:30px;
+    background:#36393F;
+    text-align:center;
+}
+
+header h1{
+    font-size:40px;
+    margin-bottom:15px;
+}
+
+header p{
+    line-height:1.6;
+    opacity:.8;
+}
+
+main{
+    max-width:1200px;
+    margin:auto;
+    display:flex;
+    flex-direction:column;
+}
+
+.section{
+    height:480px;
+    background:#3a3a3a;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:24px;
+    font-weight:bold;
+}
+
+.section:first-child{
+    border-top-left-radius:20px;
+    border-top-right-radius:20px;
+}
+
+.section:last-child{
+    border-bottom-left-radius:20px;
+    border-bottom-right-radius:20px;
+}
+
+.section1{
+    background: linear-gradient(135deg, #ff0000, #ff7b00);
+}
+
+.section2{
+    background: linear-gradient(200deg, #ff7b00, #ffe600);
+}
+
+.section3{
+    background: radial-gradient(circle at bottom, #00ff37, #ffe600);
+
+}
+
+.section4{
+    background: conic-gradient(from 180deg, #00bfff, #00ff37, #00bfff);
+}
+
+.section5{
+     background: conic-gradient(from 0deg, #00bfff, #0051ff, #00bfff);
+}
+
+.section6{
+    background: radial-gradient(circle 400px at top, #0051ff, #9900ff);
+}
+
+.section7{
+    background: linear-gradient(180deg, #9900ff, #ff00ff);
+}
+
+.section8{
+    background: linear-gradient(180deg, #ff00ff, #ff0000, #ff7b00, #ffe600, #00ff37, #00bfff, #0051ff, #9900ff);
+}
+
+.section9 {
+    background: repeating-linear-gradient(45deg, #ff0000, #3700ff 20px);
+}
+
+.section10 {
+    background: repeating-radial-gradient(circle at center, #00ffd5, #0059ff, #8400ff 20px);
+}
+
+.section11 {
+    background: repeating-conic-gradient(from 0deg, #ff00ff, #00bfff 20deg);
+}
+
+.section12 {
+    background-color: #2f3136;
+   background-image: radial-gradient(circle at center, #ff0000, #ff7b00, #ffe600, #00ff37, #00bfff, #0051ff, #9900ff);
+   background-size: 400% 400%;
+}
+
+.section13 {
+    background: conic-gradient(from 0deg at center, #ff0055 0deg 60deg, #ff7b00 60deg 120deg, #ffe600 120deg 180deg, #00ff37 180deg 240deg, #00bfff 240deg 300deg, #9900ff 300deg 360deg);
+}
+    
